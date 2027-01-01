@@ -1,6 +1,6 @@
 # Privatlivspolitik for Basket Nyheder
 
-Senest opdateret: 24. december 2026
+Senest opdateret: 1. januar 2027
 
 ## 1. Dataansvarlig
 
@@ -45,6 +45,8 @@ Når en artikel åbnes, tælles en visning på artiklen. Visninger og klik på s
 
 Når appen henter indhold, kan modtageren se din IP-adresse og almindelige tekniske oplysninger.
 
+Når appen søger efter opdateringer hos Expo, sender den et tilfældigt id for installationen og efter et nedbrud en kort fejlbesked. Når du søger efter spillere, sendes søgeteksten til vores server for at finde resultatet, men den gemmes ikke.
+
 | Leverandør | Bruges til |
 | --- | --- |
 | Supabase (servere i Irland) | Database og serverfunktioner |
@@ -67,4 +69,4 @@ Du kan bede om indsigt, rettelse, sletning eller begrænsning, gøre indsigelse 
 
 ## English summary
 
-Basket Nyheder needs no account. Google AdMob and other advertising SDKs are not yet integrated; sponsor banners use no information about you. The app does not track you. Settings and favorites stay on your device. Feedback (text, optional email, images) is used to answer you; database entries are deleted after 180 days and a copy is emailed to our Gmail inbox. If you enable notifications, we store a random installation ID, push token, language, platform, notification choices and favorite IDs; delivery history is kept up to 60 days. Article views and sponsor clicks are counted without linking them to you. The app shows public sports information about players. Contact Basket.Nyheder@gmail.com to access, correct or delete data. You may complain to the Danish Data Protection Agency.
+Basket Nyheder needs no account. Google AdMob and other advertising SDKs are not yet integrated; sponsor banners use no information about you. The app does not track you. Settings and favorites stay on your device. Feedback (text, optional email, images) is used to answer you; database entries are deleted after 180 days and a copy is emailed to our Gmail inbox. If you enable notifications, we store a random installation ID, push token, language, platform, notification choices and favorite IDs; delivery history is kept up to 60 days. Article views and sponsor clicks are counted without linking them to you. When the app checks for updates with Expo, it sends a random installation ID and, after a crash, a short error message. When you search for players, the search text is sent to our server to find the result but is not stored. The app shows public sports information about players. Contact Basket.Nyheder@gmail.com to access, correct or delete data. You may complain to the Danish Data Protection Agency.
